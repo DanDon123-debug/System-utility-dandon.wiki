@@ -4,7 +4,7 @@
 ![Windows](https://img.shields.io/badge/Platform-Windows%207%2B-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Stable-brightgreen)
-![Type](https://img.shields.io/badge/Type-For works-red)
+![Type](https://img.shields.io/badge/Type-For-works-red)
 
 **System Utility Pro** - это профессиональная системная утилита для Windows, созданная для комплексного обслуживания, диагностики и оптимизации операционной системы. Программа сочетает в себе мощь командной строки с удобным интерфейсом меню.
 
