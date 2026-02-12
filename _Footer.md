@@ -1,1 +1,1 @@
-© 2026 Dandon inc.
+Лицензия Dandon
