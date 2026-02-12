@@ -5,6 +5,8 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Stable-brightgreen)
 
+<img width="976" height="512" alt="image" src="https://github.com/user-attachments/assets/47c41e18-c8b7-4e85-8770-4c7f5397486d" />
+
 **System Utility Pro** - это профессиональная системная утилита для Windows, созданная для комплексного обслуживания, диагностики и оптимизации операционной системы. Программа сочетает в себе мощь командной строки с удобным интерфейсом меню.
 
 ## 📖 СОДЕРЖАНИЕ
@@ -49,5 +51,6 @@ git clone https://github.com/yourusername/system-utility.git
 # Или скачайте вручную
 # Создайте папку для программы
 mkdir C:\SystemUtility
-# Поместите туда SystemUtility.bat
+# Поместите туда SystemUtility.exe
+
 
